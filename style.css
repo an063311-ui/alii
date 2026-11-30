@@ -1,0 +1,46 @@
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #fff3e0;
+    text-align: center;
+}
+
+header {
+    background-color: #8b4513;
+    color: white;
+    padding: 30px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 40px;
+}
+
+.food {
+    background-color: white;
+    padding: 25px;
+    width: 180px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.food h2 {
+    color: #8b4513;
+}
+
+button {
+    background-color: #e67e22;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b4513;
+}
